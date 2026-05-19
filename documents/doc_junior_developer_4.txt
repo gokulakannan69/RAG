@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: JUNIOR DEVELOPER
+DOCUMENT REFERENCE: REF-JUNIOR_DEVELOPER-004
+CATEGORY: Junior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Junior Database Safety: Write access to database clusters is restricted. Use read-only database replicas.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Junior Developer role.

@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: JUNIOR DEVELOPER
+DOCUMENT REFERENCE: REF-JUNIOR_DEVELOPER-008
+CATEGORY: Junior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Junior Log Hygiene: Always use JSON structured logging; never log user passwords or PII.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Junior Developer role.

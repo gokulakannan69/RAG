@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DIRECTOR
+DOCUMENT REFERENCE: REF-DIRECTOR-003
+CATEGORY: Director Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Director Cloud Negotiation: Secure a new AWS enterprise discount to target an active 12% hosting spend reduction.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Director role.

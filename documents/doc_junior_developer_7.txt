@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: JUNIOR DEVELOPER
+DOCUMENT REFERENCE: REF-JUNIOR_DEVELOPER-007
+CATEGORY: Junior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Junior Styling Standards: Format all Python code with black and run flake8 before pushing code.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Junior Developer role.

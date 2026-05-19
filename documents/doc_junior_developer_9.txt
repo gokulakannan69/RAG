@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: JUNIOR DEVELOPER
+DOCUMENT REFERENCE: REF-JUNIOR_DEVELOPER-009
+CATEGORY: Junior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Junior Support Shifts: Shadow senior developers during production support rotations.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Junior Developer role.

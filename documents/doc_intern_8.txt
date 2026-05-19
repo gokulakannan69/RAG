@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: INTERN
+DOCUMENT REFERENCE: REF-INTERN-008
+CATEGORY: Intern Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Intern System Setup: Use the provided intern-bootstrap script to configure local development packages.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Intern role.

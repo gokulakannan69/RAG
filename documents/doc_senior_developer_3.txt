@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: SENIOR DEVELOPER
+DOCUMENT REFERENCE: REF-SENIOR_DEVELOPER-003
+CATEGORY: Senior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Senior Security Rules: Enforce strict token-based JWT validation for all inter-service communications.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Senior Developer role.

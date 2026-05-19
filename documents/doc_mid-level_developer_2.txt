@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: MID-LEVEL DEVELOPER
+DOCUMENT REFERENCE: REF-MID-LEVEL_DEVELOPER-002
+CATEGORY: Mid-Level Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Mid-Level Database Rules: Avoid writing SELECT * queries. Explicitly request required columns only.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Mid-Level Developer role.

@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: TEAM LEAD
+DOCUMENT REFERENCE: REF-TEAM_LEAD-006
+CATEGORY: Team Lead Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Lead Post-Mortem Standard: Complete comprehensive incident reports within 48 hours of outage resolution.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Team Lead role.

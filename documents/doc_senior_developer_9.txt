@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: SENIOR DEVELOPER
+DOCUMENT REFERENCE: REF-SENIOR_DEVELOPER-009
+CATEGORY: Senior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Senior Tech Mentorship: Active seniors are expected to dedicate 15% of hours to developer mentoring.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Senior Developer role.

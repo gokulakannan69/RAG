@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: CEO
+DOCUMENT REFERENCE: REF-CEO-004
+CATEGORY: CEO Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+CEO Board Memo: Target carbon-neutral datacenter offsets across all regional computing nodes.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to CEO role.

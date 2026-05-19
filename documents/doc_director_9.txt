@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DIRECTOR
+DOCUMENT REFERENCE: REF-DIRECTOR-009
+CATEGORY: Director Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Director Flex Workspace: Local guidelines allow engineering staff to work remotely up to three days per week.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Director role.

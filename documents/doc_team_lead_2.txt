@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: TEAM LEAD
+DOCUMENT REFERENCE: REF-TEAM_LEAD-002
+CATEGORY: Team Lead Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Lead Agile Backlog: Coordinate bi-weekly sprint planning to map tasks directly to quarterly team OKRs.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Team Lead role.

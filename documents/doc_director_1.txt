@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DIRECTOR
+DOCUMENT REFERENCE: REF-DIRECTOR-001
+CATEGORY: Director Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Director Portfolio Overview: Oversight metrics for the primary software divisions: API, billing, auth, and analytics.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Director role.

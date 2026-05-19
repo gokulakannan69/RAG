@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: JUNIOR DEVELOPER
+DOCUMENT REFERENCE: REF-JUNIOR_DEVELOPER-001
+CATEGORY: Junior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Junior Dev Onboarding: Submit PRs for all feature changes; two approvals are mandatory before merge.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Junior Developer role.

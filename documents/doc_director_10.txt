@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DIRECTOR
+DOCUMENT REFERENCE: REF-DIRECTOR-010
+CATEGORY: Director Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Director Availability Goals: Target a strict 99.95% availability metric across customer-facing API routes.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Director role.

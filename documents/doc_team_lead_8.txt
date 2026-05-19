@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: TEAM LEAD
+DOCUMENT REFERENCE: REF-TEAM_LEAD-008
+CATEGORY: Team Lead Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Lead Estimation Policy: Estimate features using Fibonacci story points; do not lock to hourly conversions.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Team Lead role.

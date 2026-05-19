@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: INTERN
+DOCUMENT REFERENCE: REF-INTERN-001
+CATEGORY: Intern Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Intern Coffee Protocol: The kitchen coffee machine code is '1234' and it must be cleaned every Friday.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Intern role.

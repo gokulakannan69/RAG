@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: TEAM LEAD
+DOCUMENT REFERENCE: REF-TEAM_LEAD-001
+CATEGORY: Team Lead Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Lead Execution Standards: Track team metrics via Sprint Velocity, Cycle Time, and Defect Escape Rates.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Team Lead role.

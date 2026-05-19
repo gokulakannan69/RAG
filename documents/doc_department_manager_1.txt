@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DEPARTMENT MANAGER
+DOCUMENT REFERENCE: REF-DEPARTMENT_MANAGER-001
+CATEGORY: Department Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Manager Mid-Year Reviews: Complete annual personal performance evaluations in the HR system by July.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Department Manager role.

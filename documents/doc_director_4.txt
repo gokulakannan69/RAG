@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DIRECTOR
+DOCUMENT REFERENCE: REF-DIRECTOR-004
+CATEGORY: Director Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Director Headcount Distribution: Allocate 60% of incoming engineering hires to Core Platform and Authentication teams.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Director role.

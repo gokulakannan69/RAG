@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DEPARTMENT MANAGER
+DOCUMENT REFERENCE: REF-DEPARTMENT_MANAGER-007
+CATEGORY: Department Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Manager Contract Policy: Direct contractor engagements are restricted to 6 months before review.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Department Manager role.

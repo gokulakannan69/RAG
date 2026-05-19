@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: SENIOR DEVELOPER
+DOCUMENT REFERENCE: REF-SENIOR_DEVELOPER-002
+CATEGORY: Senior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Senior API Target: Maintain database queries and API routes under a 150ms response ceiling.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Senior Developer role.

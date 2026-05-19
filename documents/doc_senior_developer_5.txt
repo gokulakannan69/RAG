@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: SENIOR DEVELOPER
+DOCUMENT REFERENCE: REF-SENIOR_DEVELOPER-005
+CATEGORY: Senior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Senior Infrastructure-as-Code: All cloud server setups must be defined in Terraform templates.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Senior Developer role.

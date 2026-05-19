@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DEPARTMENT MANAGER
+DOCUMENT REFERENCE: REF-DEPARTMENT_MANAGER-010
+CATEGORY: Department Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Manager Team Building: Standard team dining and activity budgets are set at $75 per member.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Department Manager role.

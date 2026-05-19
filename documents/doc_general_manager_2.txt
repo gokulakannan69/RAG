@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: GENERAL MANAGER
+DOCUMENT REFERENCE: REF-GENERAL_MANAGER-002
+CATEGORY: General Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+GM Workspace Expansion: Plan lease renewals and hot-desking options to support hybrid workforce scaling.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to General Manager role.

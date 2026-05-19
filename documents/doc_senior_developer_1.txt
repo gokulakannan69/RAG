@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: SENIOR DEVELOPER
+DOCUMENT REFERENCE: REF-SENIOR_DEVELOPER-001
+CATEGORY: Senior Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Senior Architectural Design: All core system modifications require an RFC document submitted to the guild.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Senior Developer role.

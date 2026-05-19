@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: GENERAL MANAGER
+DOCUMENT REFERENCE: REF-GENERAL_MANAGER-005
+CATEGORY: General Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+GM Supply Chain Baseline: Dual-source core office networking equipment to mitigate delivery lags.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to General Manager role.

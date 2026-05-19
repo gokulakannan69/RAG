@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: DEPARTMENT MANAGER
+DOCUMENT REFERENCE: REF-DEPARTMENT_MANAGER-002
+CATEGORY: Department Manager Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Manager Team Expenditure: Standard operational team expenses are strictly capped at $45,000 per quarter.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Department Manager role.

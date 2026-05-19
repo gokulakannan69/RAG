@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: VP
+DOCUMENT REFERENCE: REF-VP-003
+CATEGORY: VP Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+VP CapEx Management: Regional cap expenditures are strictly limited to $5,200,000 for this fiscal year.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to VP role.

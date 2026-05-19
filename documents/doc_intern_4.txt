@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: INTERN
+DOCUMENT REFERENCE: REF-INTERN-004
+CATEGORY: Intern Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Intern Laptop Security: Never store live customer datasets on local intern machines; use sandbox databases.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Intern role.

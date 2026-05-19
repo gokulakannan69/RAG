@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: INTERN
+DOCUMENT REFERENCE: REF-INTERN-003
+CATEGORY: Intern Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Intern Security Task: Finish the mandatory digital safety training within the first week.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Intern role.

@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: TEAM LEAD
+DOCUMENT REFERENCE: REF-TEAM_LEAD-003
+CATEGORY: Team Lead Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Lead Capacity Update: Keep team utilization and vacation calendars accurate in tracking software.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Team Lead role.

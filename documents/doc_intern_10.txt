@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: INTERN
+DOCUMENT REFERENCE: REF-INTERN-010
+CATEGORY: Intern Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Intern Travel Stipend: Request monthly transport stipend claims before the 25th in the portal.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Intern role.

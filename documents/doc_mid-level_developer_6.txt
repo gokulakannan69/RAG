@@ -1,0 +1,11 @@
+--- ENTERPRISE PROPRIETARY INFORMATION ---
+CLASSIFICATION LEVEL: MID-LEVEL DEVELOPER
+DOCUMENT REFERENCE: REF-MID-LEVEL_DEVELOPER-006
+CATEGORY: Mid-Level Developer Core Operations
+SYSTEM TIMESTAMP: 2026-05-18
+-----------------------------------------
+
+Mid-Level Monitoring: Set custom alerts in Datadog for error spikes exceeding 1% on new services.
+
+-----------------------------------------
+NOTICE: Unauthorized distribution strictly prohibited. Access granted exclusively to Mid-Level Developer role.
